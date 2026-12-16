@@ -1,6 +1,6 @@
 cask "songtide" do
-  version "1.2.1"
-  sha256 "85820af5b48365be9b2d58a4ccb073a4269447e42343b2c6354d1e427897fc67"
+  version "1.2.2"
+  sha256 "32fa549d2b32234b536416d8532060d8b18c8a4a9a53a1ee311c29782a2611b3"
 
   url "https://songtide.dcoded.dev/releases/Songtide-#{version}.dmg"
   name "Songtide"
